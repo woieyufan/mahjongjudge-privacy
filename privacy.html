@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隱私權政策 / Privacy Policy — 麻雀審判長 (Mahjong Judge)</title>
+  <meta name="description" content="Privacy Policy for Mahjong Judge (麻雀審判長) in Traditional Chinese, English, Japanese, Korean, and Spanish.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    :root {
+      --bg: #f6f0e4;
+      --card: #fffbf2;
+      --ink: #2a190d;
+      --muted: #6b4e34;
+      --accent: #7d4b1d;
+      --border: #d7bf98;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #150d08;
+        --card: #24170f;
+        --ink: #fff6e5;
+        --muted: #d5be9b;
+        --accent: #e8c170;
+        --border: #5a3f29;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.72;
+      padding: 24px 16px 56px;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      letter-spacing: 0.04em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 16px;
+    }
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--bg);
+      border-color: var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 26px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    }
+    section[data-lang] { display: none; }
+    section[data-lang].active { display: block; }
+    h2 {
+      font-size: 1.15rem;
+      color: var(--accent);
+      margin: 22px 0 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+    }
+    h2:first-child { margin-top: 0; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>麻雀審判長 · Mahjong Judge</h1>
+      <p class="subtitle">Privacy Policy / 隱私權政策 / プライバシーポリシー / 개인정보 처리방침 / Política de privacidad</p>
+      <div class="lang-bar" role="tablist">
+        <button class="lang-btn active" data-target="zh" onclick="setLang('zh')">繁體中文</button>
+        <button class="lang-btn" data-target="en" onclick="setLang('en')">English</button>
+        <button class="lang-btn" data-target="ja" onclick="setLang('ja')">日本語</button>
+        <button class="lang-btn" data-target="ko" onclick="setLang('ko')">한국어</button>
+        <button class="lang-btn" data-target="es" onclick="setLang('es')">Español</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <!-- 繁體中文 -->
+      <section data-lang="zh" class="active">
+        <h2>1. 基本原則（零帳號、零個人資料收集）</h2>
+        <p>「麻雀審判長」（由獨立開發者 woieyufan 製作）是一款主打離線使用的日式麻將訓練與計分應用程式。我們<strong>不要求註冊帳號</strong>，亦<strong>不設有後端追蹤伺服器</strong>，不會主動收集您的姓名、電子郵件、電話或精確位置。</p>
+
+        <h2>2. 本機加密儲存與備份</h2>
+        <ul>
+          <li>您的測驗統計、十強紀錄、成就、審判稱號、語言與外觀設定皆以 <strong>ChaCha20 加密儲存於您自己的裝置本機</strong>。</li>
+          <li>當您於設定頁匯出 <code>MJBACK1:</code> 加密備份碼或下載水墨免狀 PNG 圖片時，全部運算皆於裝置端離線完成，不會上傳至任何外部伺服器。</li>
+          <li>您可隨時於「設定」頁清除測驗紀錄、排行榜或解除安裝應用程式以刪除全部本機資料。</li>
+        </ul>
+
+        <h2>3. 廣告服務（行動版選用 Google AdMob）</h2>
+        <ul>
+          <li>Android／iOS 行動版之激勵式廣告（使用者主動點選觀看以解鎖 30 分鐘計分器無限計算）由 <strong>Google AdMob</strong> 提供。</li>
+          <li>Google AdMob 可能依其隱私政策收集裝置廣告識別碼（AD_ID／IDFA）、約略位置、裝置資訊與廣告互動紀錄以提供廣告服務與防止詐欺；您可透過系統隱私權設定或歐洲地區之 UMP 同意視窗管理或關閉個人化廣告。</li>
+          <li>詳細說明請參閱 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>。</li>
+        </ul>
+
+        <h2>4. 應用程式內購與贊助</h2>
+        <p>行動版贊助解鎖透過 Google Play 或 Apple App Store 官方內購（IAP）完成，我們不會接觸或儲存您的信用卡或任何付款帳單資訊。</p>
+
+        <h2>5. 兒童隱私與政策更新</h2>
+        <p>本應用程式未針對未滿 13 歲兒童收集個人資料。本政策如有修訂，將於本頁公布最新版本。生效日期：2026 年 12 月。</p>
+
+        <h2>6. 聯絡方式</h2>
+        <p>若您對本隱私權政策有任何疑問，請透過本應用程式之商店頁開發者聯絡信箱與我們聯繫。</p>
+      </section>
+
+      <!-- English -->
+      <section data-lang="en">
+        <h2>1. Overview (No Account, No Tracking Server)</h2>
+        <p><strong>Mahjong Judge</strong> (developed by independent creator woieyufan) is an offline-first Riichi Mahjong scoring and training app. We <strong>do not require account registration</strong> and operate <strong>no personal data tracking server</strong>. We do not collect your real name, email address, phone number, or precise location.</p>
+
+        <h2>2. Local Encrypted Storage &amp; Backups</h2>
+        <ul>
+          <li>Your quiz statistics, local Top 10 records, achievements, titles, display language, and cosmetic preferences are stored exclusively on your device using <strong>ChaCha20 encryption</strong>.</li>
+          <li>Generating <code>MJBACK1:</code> encrypted backup codes or exporting PNG certificates is processed 100% locally on your device.</li>
+          <li>You can clear your records at any time from Settings or by uninstalling the app.</li>
+        </ul>
+
+        <h2>3. Advertising (Google AdMob on Mobile)</h2>
+        <ul>
+          <li>On Android and iOS, optional rewarded video ads (initiated only when you choose to unlock 30 minutes of unlimited hand calculation) are served by <strong>Google AdMob</strong>.</li>
+          <li>Google AdMob may process device advertising identifiers (AD_ID/IDFA), approximate location, device diagnostics, and ad interaction metrics for ad delivery and fraud prevention. You may manage or opt out of personalized ads via your device privacy settings or the UMP consent dialog where applicable.</li>
+          <li>See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> for details.</li>
+        </ul>
+
+        <h2>4. In-App Purchases &amp; Support</h2>
+        <p>Mobile patronage purchases are processed solely by Google Play Billing or Apple App Store In-App Purchase. We never see or store your payment card or billing details.</p>
+
+        <h2>5. Children's Privacy &amp; Updates</h2>
+        <p>This app does not knowingly collect personal information from children under 13. Updates to this policy will be posted on this page. Effective date: December 2026.</p>
+
+        <h2>6. Contact</h2>
+        <p>For privacy inquiries, please reach out via the developer contact email listed on the app store page.</p>
+      </section>
+
+      <!-- 日本語 -->
+      <section data-lang="ja">
+        <h2>1. 基本方針（アカウント不要・追跡サーバーなし）</h2>
+        <p>「麻雀審判長」（個人開発者 woieyufan 制作）はオフライン動作を重視したリーチ麻雀の点数計算・実戦トレーニングアプリです。<strong>アカウント登録は不要</strong>であり、個人情報を収集・追跡する独自サーバーは運用していません。</p>
+
+        <h2>2. 端末内暗号化保存とバックアップ</h2>
+        <ul>
+          <li>成績統計、ローカル TOP10、実績、審判称号、表示言語およびデザイン設定はすべて <strong>ChaCha20 で暗号化して端末内のみ</strong>に保存されます。</li>
+          <li><code>MJBACK1:</code> 暗号化バックアップコードの作成や免状 PNG 画像の書き出しはすべて端末内で完結し、外部サーバーへ送信されません。</li>
+          <li>設定画面からいつでも記録を削除できるほか、アプリ削除により全データが消去されます。</li>
+        </ul>
+
+        <h2>3. 広告配信（モバイル版 Google AdMob）</h2>
+        <ul>
+          <li>Android／iOS 版のリワード広告（ユーザーが任意で視聴して 30 分間計算無制限を解放する機能）は <strong>Google AdMob</strong> により配信されます。</li>
+          <li>Google AdMob は広告配信および不正防止のため、広告 ID（AD_ID／IDFA）、おおよその位置情報、端末情報等を利用する場合があります。パーソナライズ広告は端末設定または同意ダイアログから管理・制限できます。</li>
+          <li>詳細は <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a> をご確認ください。</li>
+        </ul>
+
+        <h2>4. アプリ内課金（支援）</h2>
+        <p>モバイル版の支援購入は Google Play または Apple App Store の公式決済システムを通じて処理され、開発者がクレジットカード等の決済情報を取得・保存することはありません。</p>
+
+        <h2>5. お子様のプライバシーと改定</h2>
+        <p>13 歳未満のお子様から意図的に個人情報を収集することはありません。本ポリシーの変更は本ページにて告知します。施行日：2026 年 12 月。</p>
+
+        <h2>6. お問い合わせ</h2>
+        <p>本ポリシーに関するお問い合わせは、各アプリストア掲載の開発者連絡先メールアドレスまでご連絡ください。</p>
+      </section>
+
+      <!-- 한국어 -->
+      <section data-lang="ko">
+        <h2>1. 기본 원칙 (계정 불필요 · 추적 서버 없음)</h2>
+        <p>「마작 심판장」(1인 개발자 woieyufan 제작)은 오프라인 환경을 우선하는 리치마작 점수 계산 및 실전 훈련 앱입니다. <strong>회원가입을 요구하지 않으며</strong> 개인정보를 수집하는 별도의 추적 서버를 운영하지 않습니다.</p>
+
+        <h2>2. 기기 내 암호화 저장 및 백업</h2>
+        <ul>
+          <li>퀴즈 통계, 로컬 TOP 10 기록, 업적, 심판 칭호, 언어 및 테마 설정은 모두 <strong>ChaCha20으로 암호화되어 사용자 기기 내부에만 저장</strong>됩니다.</li>
+          <li><code>MJBACK1:</code> 암호화 백업 코드 생성 및 면허장 PNG 내보내기는 100% 기기 내에서 처리되며 외부 서버로 전송되지 않습니다.</li>
+          <li>설정 메뉴에서 언제든지 기록을 초기화하거나 앱을 삭제하여 모든 데이터를 제거할 수 있습니다.</li>
+        </ul>
+
+        <h2>3. 광고 서비스 (모바일 Google AdMob)</h2>
+        <ul>
+          <li>Android/iOS 버전의 보상형 광고(사용자가 직접 선택해 30분 무제한 계산을 해제할 때만 재생)는 <strong>Google AdMob</strong>을 통해 제공됩니다.</li>
+          <li>Google AdMob은 광고 제공 및 부정 행위 방지를 위해 광고 ID(AD_ID/IDFA), 대략적 위치, 기기 정보 및 광고 상호작용 데이터를 처리할 수 있으며, 기기 개인정보 설정이나 동의 창에서 맞춤 광고를 제한할 수 있습니다.</li>
+          <li>자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>을 참고하세요.</li>
+        </ul>
+
+        <h2>4. 인앱 결제 및 후원</h2>
+        <p>모바일 후원은 Google Play 결제 또는 Apple App Store 인앱 결제를 통해 처리되며 개발자는 결제 카드 정보를 수집하거나 저장하지 않습니다.</p>
+
+        <h2>5. 아동 개인정보 보호 및 개정</h2>
+        <p>본 앱은 만 13세 미만 아동의 개인정보를 고의로 수집하지 않습니다. 정책 변경 시 본 페이지에 최신 버전을 게시합니다. 시행일: 2026년 12월.</p>
+
+        <h2>6. 문의</h2>
+        <p>개인정보 관련 문의는 앱 스토어에 등록된 개발자 이메일로 연락해 주세요.</p>
+      </section>
+
+      <!-- Español -->
+      <section data-lang="es">
+        <h2>1. Resumen (Sin cuentas ni servidor de rastreo)</h2>
+        <p><strong>Juez de Mahjong</strong> (desarrollado por el creador independiente woieyufan) es una aplicación offline de cálculo y entrenamiento de Mahjong Riichi. <strong>No exigimos registro de cuenta</strong> ni operamos servidores de seguimiento de datos personales.</p>
+
+        <h2>2. Almacenamiento local cifrado y copias de seguridad</h2>
+        <ul>
+          <li>Tus estadísticas, récords locales Top 10, logros, títulos, idioma y preferencias visuales se guardan exclusivamente en tu dispositivo mediante <strong>cifrado ChaCha20</strong>.</li>
+          <li>La exportación de códigos de respaldo <code>MJBACK1:</code> y diplomas PNG se procesa 100% de forma local en tu dispositivo.</li>
+          <li>Puedes borrar tus registros en cualquier momento desde Ajustes o desinstalando la aplicación.</li>
+        </ul>
+
+        <h2>3. Publicidad (Google AdMob en dispositivos móviles)</h2>
+        <ul>
+          <li>En Android e iOS, los anuncios bonificados opcionales (que solo se muestran si eliges desbloquear 30 minutos de cálculo ilimitado) son gestionados por <strong>Google AdMob</strong>.</li>
+          <li>Google AdMob puede utilizar identificadores de publicidad del dispositivo (AD_ID/IDFA), ubicación aproximada, diagnósticos y métricas de interacción para mostrar anuncios y prevenir fraudes. Puedes gestionar o desactivar los anuncios personalizados en los ajustes de privacidad de tu dispositivo o mediante el aviso de consentimiento UMP.</li>
+          <li>Consulta la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a> para más información.</li>
+        </ul>
+
+        <h2>4. Compras integradas y apoyo</h2>
+        <p>Las compras de apoyo en móviles se procesan únicamente a través de Google Play Billing o Apple App Store In-App Purchase. Nunca accedemos ni almacenamos datos de tu tarjeta o facturación.</p>
+
+        <h2>5. Privacidad infantil y actualizaciones</h2>
+        <p>Esta aplicación no recopila conscientemente datos personales de menores de 13 años. Cualquier cambio en esta política se publicará en esta página. Fecha de entrada en vigor: diciembre de 2026.</p>
+
+        <h2>6. Contacto</h2>
+        <p>Para consultas sobre privacidad, contáctanos a través del correo del desarrollador indicado en la ficha de la tienda.</p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 woieyufan · <a href="./">← 返回應用程式 / Back to App</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(code) {
+      document.querySelectorAll('section[data-lang]').forEach(s => {
+        s.classList.toggle('active', s.dataset.lang === code);
+      });
+      document.querySelectorAll('.lang-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.target === code);
+      });
+      try { history.replaceState(null, '', '#' + code); } catch (_) {}
+    }
+    (function initLang() {
+      const hash = (location.hash || '').replace('#', '').toLowerCase();
+      const nav = (navigator.language || 'zh').toLowerCase();
+      const pick = ['zh', 'en', 'ja', 'ko', 'es'].includes(hash)
+        ? hash
+        : nav.startsWith('ja') ? 'ja'
+        : nav.startsWith('ko') ? 'ko'
+        : nav.startsWith('es') ? 'es'
+        : nav.startsWith('en') ? 'en'
+        : 'zh';
+      setLang(pick);
+    })();
+  </script>
+</body>
+</html>
